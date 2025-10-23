@@ -1,0 +1,20 @@
+# === 音频处理与语音识别 ===
+vosk
+sounddevice
+
+# === OpenAI API ===
+openai
+
+# === 文本转语音（使用 espeak-ng 系统程序，不需要 Python 库） ===
+
+# === 图像识别 & YOLOv5 ===
+torch
+torchvision
+torchaudio
+opencv-python
+numpy
+
+# === 可选扩展（开发调试 / 模型加载） ===
+matplotlib
+Pillow
+python-dotenv
